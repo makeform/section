@@ -16,4 +16,6 @@ module.exports =
         "新增": "新增"
         "刪除": "刪除"
         "無資料": "無資料"
-  init: (opt) ->
+  init: ({pubsub}) ->
+    # section has no header as table does, so show field titles ( `@makeform/table` >= 3.1.0 )
+    pubsub.fire \@makeform/table:init, field: display: \block

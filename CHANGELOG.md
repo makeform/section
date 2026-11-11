@@ -1,5 +1,12 @@
 # Change Logs
 
+## v2.0.3
+
+ - show field titles again: `@makeform/table` >= 3.0.0 renders fields inline ( without title ) by default,
+   which is fine for table ( with its own header ) but not for section. config table with
+   `@makeform/table:init` event ( `@makeform/table` >= 3.1.0 ) to bring titles back.
+
+
 ## v2.0.2
 
  - fix bug: i18n resource uses `zh` instead of `zh-TW`, so `zh-TW` falls back to English.

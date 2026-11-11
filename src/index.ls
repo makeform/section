@@ -1,6 +1,8 @@
 module.exports =
   pkg:
-    name: "@makeform/section", extend: {name: "@makeform/table", dom: "overwrite"}
+    name: \@makeform/section
+    extend: name: \@makeform/table, dom: \overwrite
+    host: name: \@grantdash/composer
     i18n:
       en:
         "加入新欄位": "Add New record"

@@ -1,5 +1,13 @@
 # Change Logs
 
+## v3.0.0
+
+ - support `@grantdash/composer` host
+   - add `pkg.host`
+   - add `slotroot` for composer to place child fields, since we overwrite `@makeform/table` DOM
+ - require `@makeform/table` >= 3.1.0 ( composer supported, along with `@makeform/table:init` event )
+
+
 ## v2.0.3
 
  - show field titles again: `@makeform/table` >= 3.0.0 renders fields inline ( without title ) by default,

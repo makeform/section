@@ -1,6 +1,8 @@
 div
   script(type="@plotdb/block"): include:lsc index.ls
   div(plug="body")
+    //- slot for `@grantdash/composer` to place child fields. required since we overwrite table DOM.
+    .cps-ctrl: .slot-root(ld="slotroot")
     .bg-light.p-4.text-center.mb-2(ld="no-data",t) 無資料
     .border.p-4.rounded.mb-1(ld-each="row")
       div(style="vertical-align:middle;",ld-each="editor-field")

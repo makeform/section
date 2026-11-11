@@ -1,5 +1,10 @@
 # Change Logs
 
+## v2.0.2
+
+ - fix bug: i18n resource uses `zh` instead of `zh-TW`, so `zh-TW` falls back to English.
+
+
 ## v2.0.1
 
  - upgrade dependencies

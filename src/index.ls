@@ -9,7 +9,7 @@ module.exports =
         "新增": "Add"
         "刪除": "Delete"
         "無資料": "No Data"
-      zh:
+      "zh-TW":
         "加入新欄位": "加入新欄位"
         "取消": "取消"
         "加入": "加入"

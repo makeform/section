@@ -1,5 +1,11 @@
 # Change Logs
 
+## v3.0.1
+
+ - i18n `entry` ( `第 N 筆` ) for `export` from `@makeform/table`
+ - upgrade `@plotdb/srcbuild` and `fedep` ( npm audit: no high / critical left )
+
+
 ## v3.0.0
 
  - support `@grantdash/composer` host
